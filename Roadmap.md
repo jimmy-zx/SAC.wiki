@@ -9,10 +9,7 @@ Project design document
 Stabilize interfaces
 
 ### 0.2
-A playable instance of Tetris
+A playable instance of Tetris, with options to customize.
 
 ### 0.3
-Implement most of the [Tetris Guideline](https://tetris.wiki/Tetris_Guideline)
-
-### 0.4
-Support for additional features
+Implement advanced features like Creative Mode
